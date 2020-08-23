@@ -12,5 +12,6 @@ DR2 will include visits associated with the Wide Fast Deep (WFD) survey of the m
     56           conf/survey/DDcosmology1.conf 
 ```
 The additional DC2 visits that sample the DDF have `propID=56`.  Here's a plot of the pointing directions for the Year 1 (Y1) DC2 visits:
+
 ![](https://user-images.githubusercontent.com/1994473/90984378-50c92200-e529-11ea-8986-adcc689cf527.png)
 ## Simulated Images
